@@ -142,7 +142,9 @@ Built entirely on **Atlassian Forge (`nodejs24.x`, UI Kit `@forge/react` v12, `@
 ### Try It Out / Judge Access Instructions
 - **Forge Installation Link:** `<PASTE_FORGE_SHARE_URL_HERE>`
 - **Public YouTube Demo (<5 min):** `<PASTE_YOUTUBE_DEMO_URL_HERE>`
-- **Source Repository (optional):** `<PASTE_GITHUB_REPO_URL_HERE>`
+- **Source Repository:** `https://github.com/kizabgd123/cothinker-contextgate-forge`
+- **Privacy Policy URL:** `https://github.com/kizabgd123/cothinker-contextgate-forge/blob/master/PRIVACY.md`
+- **Terms of Service URL:** `https://github.com/kizabgd123/cothinker-contextgate-forge/blob/master/TERMS.md`
 
 **Testing Steps for Judges:**
 1. Click the Forge installation link above and install onto a free Jira + Confluence Cloud site (no API keys required — zero paid Forge LLM APIs are used).
