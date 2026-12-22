@@ -34,17 +34,15 @@ Already completed & verified (`forge lint`: **No issues found**; `npm test`: **2
   - Confluence: `one-atlas-wxww.atlassian.net` (`902a8600-6430-4afc-8990-8782005ed098`)
 - **Developer Console:** `https://developer.atlassian.com/console/myapps/6c2d3ae9-1895-4bd4-b7c2-c0e856405cc6/overview`
 - **Distribution / Sharing Page:** `https://developer.atlassian.com/console/myapps/6c2d3ae9-1895-4bd4-b7c2-c0e856405cc6/manage/distribution`
+- **Judge Installation Link (Live, `production` v2):** https://developer.atlassian.com/console/install/6c2d3ae9-1895-4bd4-b7c2-c0e856405cc6?signature=AYABeLbd4zxTAw2TP4oJP5C4HJcAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBZHXEfrBrpCO0NeWISFaoYAAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDJBj%2BeYzGroVNfMA8AIBEIA7piuLlhVLGz70poJJii9skgCZES9EZ%2FQUrvSy2socfURtylcOp%2F%2BJTzaRc8%2BRrzfMV%2FknwatBfMwyKpwAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEKVtGgUCEc9VMNSyEaXrRBAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhCA4dkPF%2F34tM7R%2BAgEQgDuAq13afMvPDNHvD8GRy3lzKso%2FSZaAURVXo9IayHNzr%2FZrrHUVW4%2BT%2BaYGgrhsLiUosvtgeYeN7E2LPAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAZGXDPB56mrvgLivUuIAQqMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyy7kA8AX52F0U9WyECARCAOwgjMyRM3VVYP3biT47L5i3yr146LdoW6%2BADOuLV7Z8yaqh0BdzVoM44kFWdJuswxp%2Bj%2BiZOBwealBHXAgAAAAAMAAAQAAAAAAAAAAAAAAAAAPzVe%2B2fHWXDfq0fyVJI2x7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKtk3vfXUJ7OZVgafb9SsNBLU6p4QZVaiCLoVnu5BcN0M8TMIpgd8Bkv%2FTEsGNwlB2tSA7C0EbNB93S2GSNj2PYC6E%3D&product=confluence&product=jira&product=ecosystem&product=compass
 
-### Final 2-Click Step to Generate Judge Installation Link
-1. Open [Distribution in Atlassian Developer Console](https://developer.atlassian.com/console/myapps/6c2d3ae9-1895-4bd4-b7c2-c0e856405cc6/manage/distribution).
-2. Click **"Start sharing your app"** (shares the deployed `production` v2 app).
-3. Copy the generated installation URL and replace `<PASTE_FORGE_SHARE_URL_HERE>` below.
-4. *(Optional hybrid LLM)* If you want external LLM responses on top of zero-cost deterministic + native Rovo execution, run:
+### Optional Post-Deploy Configuration
+1. *(Optional hybrid LLM)* If you want external LLM responses on top of zero-cost deterministic + native Rovo execution, run:
    ```bash
    cd /home/kizamladjanijebac/Documents/antigravity/cothinker-contextgate-forge
    forge variables set -e production --encrypt GEMINI_API_KEY "<YOUR_GEMINI_KEY>"
    ```
-5. *(Optional Devpost MCP refresh)* Refresh the expired Bearer JWT in `~/.gemini/antigravity/mcp_config.json` (expired `2026-08-31`), or paste Section 5 directly into [codegeist2026.devpost.com](https://codegeist2026.devpost.com/).
+2. *(Optional Devpost MCP refresh)* Refresh the expired Bearer JWT in `~/.gemini/antigravity/mcp_config.json` (expired `2026-08-31`), or paste Section 5 directly into [codegeist2026.devpost.com](https://codegeist2026.devpost.com/).
 
 ---
 
@@ -140,7 +138,7 @@ Built entirely on **Atlassian Forge (`nodejs24.x`, UI Kit `@forge/react` v12, `@
 `atlassian-forge`, `jira`, `confluence`, `rovo`, `mcp`, `nodejs`, `react`, `ui-kit`, `ai-governance`, `safety`, `javascript`
 
 ### Try It Out / Judge Access Instructions
-- **Forge Installation Link:** `<PASTE_FORGE_SHARE_URL_HERE>`
+- **Forge Installation Link:** `https://developer.atlassian.com/console/install/6c2d3ae9-1895-4bd4-b7c2-c0e856405cc6?signature=AYABeLbd4zxTAw2TP4oJP5C4HJcAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBZHXEfrBrpCO0NeWISFaoYAAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDJBj%2BeYzGroVNfMA8AIBEIA7piuLlhVLGz70poJJii9skgCZES9EZ%2FQUrvSy2socfURtylcOp%2F%2BJTzaRc8%2BRrzfMV%2FknwatBfMwyKpwAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEKVtGgUCEc9VMNSyEaXrRBAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhCA4dkPF%2F34tM7R%2BAgEQgDuAq13afMvPDNHvD8GRy3lzKso%2FSZaAURVXo9IayHNzr%2FZrrHUVW4%2BT%2BaYGgrhsLiUosvtgeYeN7E2LPAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAZGXDPB56mrvgLivUuIAQqMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyy7kA8AX52F0U9WyECARCAOwgjMyRM3VVYP3biT47L5i3yr146LdoW6%2BADOuLV7Z8yaqh0BdzVoM44kFWdJuswxp%2Bj%2BiZOBwealBHXAgAAAAAMAAAQAAAAAAAAAAAAAAAAAPzVe%2B2fHWXDfq0fyVJI2x7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKtk3vfXUJ7OZVgafb9SsNBLU6p4QZVaiCLoVnu5BcN0M8TMIpgd8Bkv%2FTEsGNwlB2tSA7C0EbNB93S2GSNj2PYC6E%3D&product=confluence&product=jira&product=ecosystem&product=compass`
 - **Public YouTube Demo (<5 min):** `<PASTE_YOUTUBE_DEMO_URL_HERE>`
 - **Source Repository:** `https://github.com/kizabgd123/cothinker-contextgate-forge`
 - **Privacy Policy URL:** `https://github.com/kizabgd123/cothinker-contextgate-forge/blob/master/PRIVACY.md`
